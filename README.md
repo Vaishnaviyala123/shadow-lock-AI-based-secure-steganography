@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Welcome to your Lovable project
 
 ## Project info
@@ -71,3 +72,7 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+=======
+# shadow-lock-AI-based-secure-steganography
+shadow lock AI based secure steganography &amp; emotion intelligence system using python
+>>>>>>> 70ce1d9213443107905405227b79b59bf495e139
